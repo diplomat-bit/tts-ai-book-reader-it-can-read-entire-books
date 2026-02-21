@@ -1,0 +1,5 @@
+{
+  "name": "VoxGemini TTS",
+  "description": "A high-fidelity text-to-speech application powered by Gemini 2.5 Flash, featuring multiple voices and real-time audio generation.",
+  "requestFramePermissions": []
+}
